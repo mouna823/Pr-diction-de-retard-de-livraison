@@ -1,5 +1,5 @@
 # Étude de conception – Prédiction de retard de livraison
-Groupe : [noms]  ·  Version : brouillon  ·  Date : 02/11/2026
+Groupe : ESSIFI Aymene · LANOUARI Mouna · ZIDANI Rihab  ·  Version : 1.0  ·  Date : 07/12/2026
 
 ---
 

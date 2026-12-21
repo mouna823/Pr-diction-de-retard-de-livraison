@@ -1,6 +1,6 @@
 # Compte rendu · TP10 : MaintAI 1.0, mesuré, expliqué, documenté
 
-**Groupe :** non renseigné · **Membre :** Aymene Essifi · **Date :** 21/12/2026
+**Groupe :** G2 · **Membre :** Aymene Essifi · **Date :** 21/12/2026
 
 > Les prédictions sont rédigées avant les sorties correspondantes. Les résultats ci-dessous sont ceux obtenus localement avec le jeu synthétique par défaut (5 000 relevés, graine 42). Les opérations GitHub non réalisées sont signalées comme telles.
 

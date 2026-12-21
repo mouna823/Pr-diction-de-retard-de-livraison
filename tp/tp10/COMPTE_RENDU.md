@@ -223,7 +223,7 @@ Classement des fichiers de `tests/` par niveau (certains couvrent plusieurs couc
 
 La fiche [docs/model_card.md](docs/model_card.md) est remplie : **oui**. Les tests de fiche passent.
 
-**Tag `v1.0.0` et image GHCR :** pas encore publiés. Le tag de release sera à pousser après revue et fusion de la branche TP10 ; la CI du dépôt est configurée pour publier ensuite l'image.
+**Tag `v1.0.0` et image GHCR :** pas encore publiés. Le workflow TP10 publiera l'image quand le tag `v1.0.0` sera poussé ; attendre la vérification de la CI avant de créer ce tag.
 
 ## 5. Décision : ADR 009 « le seuil par le coût »
 
@@ -238,7 +238,7 @@ L'ADR complet est dans [docs/adr/009-seuil-par-le-cout.md](docs/adr/009-seuil-pa
 
 ## 7. Le rendu Git
 
-Branche de livraison : `feature/tp10` · pull request : à créer après le push · CI distante : à vérifier après le push · tag `v1.0.0` : non poussé (à faire après fusion). La suite locale compte 134 tests réussis et le lint Ruff passe.
+Branche publiée : `feature/tp10`, commit `41c2d14`, poussé aussi sur `main` comme demandé. La CI de la branche est verte ; la CI déclenchée sur `main` est à vérifier dans [GitHub Actions](https://github.com/mouna823/Pr-diction-de-retard-de-livraison/actions). Pas de pull request ouverte (push direct sur `main`). Le tag `v1.0.0` et l'image GHCR restent à publier après validation de la CI. La suite locale compte 134 tests réussis et le lint Ruff passe.
 
 ## 8. Ce qui reste flou
 

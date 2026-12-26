@@ -1,0 +1,8 @@
+# Poste de développement : l'image Docker + les outils de suivi et de qualité.
+-r requirements-docker.txt
+mlflow==3.18.0
+dvc==3.67.1
+pytest==9.2.0
+ruff==0.17.8
+build==1.6.1
+matplotlib==3.11.2

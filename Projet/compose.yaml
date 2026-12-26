@@ -1,0 +1,39 @@
+# docker compose up -d --build
+# L'assistant utilise Gemini (GEMINI_API_KEY dans .env) ou Ollama, installé sur le PC.
+services:
+  api:
+    build: .
+    image: retard:1.1.0
+    env_file: .env
+    environment:
+      RETARD_LLM_URL: http://host.docker.internal:11434  # le PC, vu du conteneur
+    ports:
+      - "8000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./models:/app/models:ro
+      - journaux:/app/logs
+      - index:/app/index
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; httpx.get('http://localhost:8000/health').raise_for_status()"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  ui:
+    image: retard:1.1.0
+    command: python -m streamlit run ui/app.py --server.address 0.0.0.0 --server.headless true
+    environment:
+      RETARD_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  journaux:
+  index:

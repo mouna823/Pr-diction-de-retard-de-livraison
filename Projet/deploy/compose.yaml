@@ -1,0 +1,31 @@
+# Sur le serveur : ce fichier, un .env, et les dossiers models/ et data/ à côté. Pas de code.
+services:
+  api:
+    image: ${RETARD_IMAGE:?indiquez RETARD_IMAGE dans .env}
+    env_file: .env
+    ports:
+      - "8000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./models:/app/models:ro
+      - journaux:/app/logs
+      - index:/app/index
+    restart: unless-stopped
+
+  ui:
+    image: ${RETARD_IMAGE:?indiquez RETARD_IMAGE dans .env}
+    command: python -m streamlit run ui/app.py --server.address 0.0.0.0 --server.headless true
+    environment:
+      RETARD_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  journaux:
+  index:

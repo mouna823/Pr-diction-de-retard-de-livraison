@@ -1,0 +1,15 @@
+{"question": "À quelle heure les colis sont-ils remis au transporteur ?", "source": "01_remise_transporteur.md", "attendu": "16 h"}
+{"question": "Comment envoyer un paquet très lourd, de 35 kg ?", "source": "01_remise_transporteur.md", "attendu": "palette"}
+{"question": "Combien de temps faut-il garder la copie du bordereau ?", "source": "01_remise_transporteur.md", "attendu": "12 mois"}
+{"question": "Le système signale un risque de retard, que dois-je faire ?", "source": "02_traitement_alerte_retard.md", "attendu": "express"}
+{"question": "Qui relit le registre des alertes, et quand ?", "source": "02_traitement_alerte_retard.md", "attendu": "vendredi"}
+{"question": "Le carton est arrivé abîmé, quelle est la marche à suivre ?", "source": "03_colis_endommage.md", "attendu": "photos"}
+{"question": "Sous quel délai envoyer la réclamation au transporteur ?", "source": "03_colis_endommage.md", "attendu": "3 jours"}
+{"question": "À partir de quand un colis est-il considéré comme perdu ?", "source": "04_colis_perdu.md", "attendu": "7 jours"}
+{"question": "Combien de temps a le transporteur pour répondre à une enquête ?", "source": "04_colis_perdu.md", "attendu": "10 jours"}
+{"question": "Pendant combien de jours le client peut-il renvoyer un produit ?", "source": "05_retours_clients.md", "attendu": "14 jours"}
+{"question": "Que reçoit le client pour un retard de 10 jours ?", "source": "06_compensation_retard.md", "attendu": "60 DH"}
+{"question": "Un retard de 5 jours donne droit à quoi ?", "source": "06_compensation_retard.md", "attendu": "frais de port"}
+{"question": "Comment protéger un objet en verre ?", "source": "07_emballage.md", "attendu": "bulle"}
+{"question": "Peut-on envoyer des batteries au lithium par avion ?", "source": "07_emballage.md", "attendu": "jamais"}
+{"question": "Que change-t-on pendant les fêtes de fin d'année ?", "source": "08_periodes_de_pointe.md", "attendu": "11 h"}

@@ -1,0 +1,20 @@
+# environnement et caches
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+# secrets : jamais dans Git
+.env
+# données : seul le reçu .dvc va dans Git
+data/brut/
+data/*.csv
+# modèles, journaux, index : ils se reconstruisent
+models/
+logs/
+index/
+mlflow.db
+mlruns/
+mlartifacts/
